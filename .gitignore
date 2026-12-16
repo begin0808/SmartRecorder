@@ -1,0 +1,25 @@
+# Dependencies & Frontend build
+node_modules/
+dist/
+.vite/
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+
+# Portable release packages & archives (publish via GitHub Releases instead)
+Studio0808_*_Portable/
+Studio0808_智慧錄音機*/
+*.zip
+
+# Local audio recordings & test files
+*.mp3
+*.wav
+*.m4a
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

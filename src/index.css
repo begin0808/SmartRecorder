@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    font-family: "Segoe UI Variable Text", "Microsoft JhengHei UI", "PingFang TC", system-ui, -apple-system, sans-serif;
+    user-select: none;
+  }
+}
+
+/* Clearly visible warm scrollbar so scrollable lists are unmistakable */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(180, 155, 130, 0.12);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(180, 145, 115, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(234, 88, 77, 0.65);
+}
+
+/* Warm custom range slider */
+input[type="range"].sonara-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 9999px;
+  background: #E8DDD0;
+  outline: none;
+}
+
+input[type="range"].sonara-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  border-radius: 9999px;
+  background: #EA584D;
+  border: 2px solid #FFFFFF;
+  cursor: pointer;
+  box-shadow: 0 1px 6px rgba(234, 88, 77, 0.45);
+  transition: transform 0.12s ease;
+}
+
+input[type="range"].sonara-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+@keyframes rec-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(234, 88, 77, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(234, 88, 77, 0);
+  }
+}
+
+@keyframes standby-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 9px rgba(245, 158, 11, 0);
+  }
+}
+
+.animate-rec-pulse {
+  animation: rec-pulse 1.8s infinite;
+}
+
+.animate-standby-pulse {
+  animation: standby-pulse 2.2s infinite;
+}
