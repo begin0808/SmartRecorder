@@ -60,32 +60,12 @@
 
 ---
 
-## 從原始碼建置（開發者指南）
+## 作者與交流
 
-### 環境需求
-- [Node.js](https://nodejs.org/) 20+
-- [Rust](https://www.rust-lang.org/)（支援 `x86_64-pc-windows-msvc` 或 `x86_64-pc-windows-gnu`）
-
-### 常用指令
-
-```powershell
-# 複製專案
-git clone https://github.com/begin0808/SmartRecorder.git
-cd SmartRecorder
-
-# 安裝前端依賴
-npm install
-
-# 啟動開發模式
-npm run tauri dev
-
-# 執行 Rust 音訊引擎單元測試
-cd src-tauri
-cargo test -- --nocapture
-
-# 建置獨立正式版執行檔（約 5 MB）
-npm run tauri build -- --no-bundle
-```
+- **工作室**：[Studio0808 智造實驗室](https://begin0808.github.io/studio0808/)
+- **Facebook**：[https://www.facebook.com/begin.li.1/](https://www.facebook.com/begin.li.1/)
+- **贊助與支持**：[請我喝杯咖啡（Buy Me a Coffee）](https://buymeacoffee.com/studio0808)
+- **問題回報與建議**：歡迎於 [GitHub Issues](https://github.com/begin0808/SmartRecorder/issues) 留言回饋使用心得、Bug 回報或功能建議！
 
 ---
 
